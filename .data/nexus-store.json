@@ -1,0 +1,517 @@
+{
+  "users": [
+    {
+      "id": "usr_demo_mariano",
+      "clientId": "NXC-2026-1048",
+      "email": "mariano.demo@nexusbank.local",
+      "passwordHash": "a31df3da0ce6055b3c15b43e4bb51cfc:1b8a264321b267fa6ba527e9e11f102bd4a8c61a317086a79f57323e9f716f0f52688f85c9b3b1a0a7c639f18f10ef6b7971e253974b45fdfeb8b560567eaf58",
+      "emailVerified": true,
+      "status": "active",
+      "referralCode": "NEXUS-MARIANO-2026",
+      "firstName": "Mariano",
+      "lastName": "Laurent",
+      "phone": "+33 6 12 34 56 78",
+      "country": "France",
+      "preferredCurrency": "EUR",
+      "themePreference": "dark",
+      "createdAt": "2026-11-17T17:00:28.663Z",
+      "updatedAt": "2026-12-28T17:00:28.663Z"
+    },
+    {
+      "id": "usr_ref_claire",
+      "clientId": "NXC-2026-1192",
+      "email": "claire.dubois@nexusbank.local",
+      "passwordHash": "a31df3da0ce6055b3c15b43e4bb51cfc:1b8a264321b267fa6ba527e9e11f102bd4a8c61a317086a79f57323e9f716f0f52688f85c9b3b1a0a7c639f18f10ef6b7971e253974b45fdfeb8b560567eaf58",
+      "emailVerified": true,
+      "status": "active",
+      "referralCode": "NEXUS-CLAIRE-2026",
+      "referredByUserId": "usr_demo_mariano",
+      "firstName": "Claire",
+      "lastName": "Dubois",
+      "phone": "+33 6 22 33 44 55",
+      "country": "Belgique",
+      "preferredCurrency": "EUR",
+      "themePreference": "light",
+      "createdAt": "2026-12-08T17:00:28.663Z",
+      "updatedAt": "2026-12-25T17:00:28.663Z"
+    },
+    {
+      "id": "usr_ref_karim",
+      "clientId": "NXC-2026-1231",
+      "email": "karim.benali@nexusbank.local",
+      "passwordHash": "a31df3da0ce6055b3c15b43e4bb51cfc:1b8a264321b267fa6ba527e9e11f102bd4a8c61a317086a79f57323e9f716f0f52688f85c9b3b1a0a7c639f18f10ef6b7971e253974b45fdfeb8b560567eaf58",
+      "emailVerified": true,
+      "status": "active",
+      "referralCode": "NEXUS-KARIM-2026",
+      "referredByUserId": "usr_demo_mariano",
+      "firstName": "Karim",
+      "lastName": "Benali",
+      "phone": "+33 6 88 99 11 22",
+      "country": "France",
+      "preferredCurrency": "EUR",
+      "themePreference": "dark",
+      "createdAt": "2026-12-17T17:00:28.663Z",
+      "updatedAt": "2026-12-27T17:00:28.663Z"
+    },
+    {
+      "id": "usr_ref_sophie",
+      "clientId": "NXC-2026-1305",
+      "email": "sophie.martin@nexusbank.local",
+      "passwordHash": "a31df3da0ce6055b3c15b43e4bb51cfc:1b8a264321b267fa6ba527e9e11f102bd4a8c61a317086a79f57323e9f716f0f52688f85c9b3b1a0a7c639f18f10ef6b7971e253974b45fdfeb8b560567eaf58",
+      "emailVerified": false,
+      "status": "active",
+      "referralCode": "NEXUS-SOPHIE-2026",
+      "referredByUserId": "usr_demo_mariano",
+      "firstName": "Sophie",
+      "lastName": "Martin",
+      "phone": "+33 6 77 66 55 44",
+      "country": "Suisse",
+      "preferredCurrency": "EUR",
+      "themePreference": "light",
+      "createdAt": "2026-12-26T17:00:28.663Z",
+      "updatedAt": "2026-12-26T17:00:28.663Z"
+    }
+  ],
+  "accounts": [
+    {
+      "id": "acc_demo_mariano",
+      "userId": "usr_demo_mariano",
+      "demoAccountNumber": "NXD-2026-8841-0192",
+      "label": "Compte principal de démonstration",
+      "currency": "EUR",
+      "balance": 14850.4,
+      "affiliateBonusBalance": 50,
+      "status": "active",
+      "createdAt": "2026-11-17T17:00:28.663Z"
+    },
+    {
+      "id": "acc_ref_claire",
+      "userId": "usr_ref_claire",
+      "demoAccountNumber": "NXD-2026-4410-2081",
+      "label": "Compte principal de démonstration",
+      "currency": "EUR",
+      "balance": 3420,
+      "affiliateBonusBalance": 0,
+      "status": "active",
+      "createdAt": "2026-12-08T17:00:28.663Z"
+    },
+    {
+      "id": "acc_ref_karim",
+      "userId": "usr_ref_karim",
+      "demoAccountNumber": "NXD-2026-7312-9045",
+      "label": "Compte principal de démonstration",
+      "currency": "EUR",
+      "balance": 1950.5,
+      "affiliateBonusBalance": 0,
+      "status": "active",
+      "createdAt": "2026-12-17T17:00:28.663Z"
+    },
+    {
+      "id": "acc_ref_sophie",
+      "userId": "usr_ref_sophie",
+      "demoAccountNumber": "NXD-2026-6104-5528",
+      "label": "Compte principal de démonstration",
+      "currency": "EUR",
+      "balance": 600,
+      "affiliateBonusBalance": 0,
+      "status": "active",
+      "createdAt": "2026-12-26T17:00:28.663Z"
+    }
+  ],
+  "beneficiaries": [
+    {
+      "id": "ben_1",
+      "userId": "usr_demo_mariano",
+      "name": "Claire Dubois",
+      "demoAccountNumber": "NXD-2026-4410-2081",
+      "label": "Épargne partagée démo",
+      "createdAt": "2026-12-11T17:00:28.663Z"
+    },
+    {
+      "id": "ben_2",
+      "userId": "usr_demo_mariano",
+      "name": "Karim Benali",
+      "demoAccountNumber": "NXD-2026-7312-9045",
+      "label": "Projet studio démo",
+      "createdAt": "2026-12-20T17:00:28.663Z"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "tx_1",
+      "reference": "DEP-261201-A91F",
+      "userId": "usr_demo_mariano",
+      "accountId": "acc_demo_mariano",
+      "type": "deposit",
+      "direction": "credit",
+      "amount": 12000,
+      "currency": "EUR",
+      "status": "completed",
+      "description": "Dépôt de démonstration approuvé (Virement test)",
+      "counterparty": "Validation interne démo",
+      "createdAt": "2026-12-01T17:00:28.663Z"
+    },
+    {
+      "id": "tx_2",
+      "reference": "DEP-261214-C402",
+      "userId": "usr_demo_mariano",
+      "accountId": "acc_demo_mariano",
+      "type": "deposit",
+      "direction": "credit",
+      "amount": 5200,
+      "currency": "EUR",
+      "status": "completed",
+      "description": "Dépôt de démonstration approuvé (Carte test)",
+      "counterparty": "Validation interne démo",
+      "createdAt": "2026-12-15T17:00:28.663Z"
+    },
+    {
+      "id": "tx_3",
+      "reference": "CRD-261216-7B19",
+      "userId": "usr_demo_mariano",
+      "accountId": "acc_demo_mariano",
+      "type": "card_topup",
+      "direction": "debit",
+      "amount": 1500,
+      "currency": "EUR",
+      "status": "completed",
+      "description": "Recharge carte NEXUS Premium (•••• 7428)",
+      "counterparty": "Carte virtuelle démo",
+      "createdAt": "2026-12-17T17:00:28.663Z"
+    },
+    {
+      "id": "tx_4",
+      "reference": "VIR-261220-E2D1",
+      "userId": "usr_demo_mariano",
+      "accountId": "acc_demo_mariano",
+      "type": "transfer_out",
+      "direction": "debit",
+      "amount": 849.6,
+      "currency": "EUR",
+      "status": "completed",
+      "description": "Virement interne — Projet studio démo",
+      "counterparty": "Karim Benali",
+      "createdAt": "2026-12-21T17:00:28.663Z"
+    },
+    {
+      "id": "tx_5",
+      "reference": "BON-261224-90F4",
+      "userId": "usr_demo_mariano",
+      "accountId": "acc_demo_mariano",
+      "type": "bonus_transfer",
+      "direction": "credit",
+      "amount": 25,
+      "currency": "EUR",
+      "status": "completed",
+      "description": "Transfert de bonus d’affiliation validé",
+      "counterparty": "Programme Affiliation NEXUS",
+      "createdAt": "2026-12-25T17:00:28.663Z"
+    },
+    {
+      "id": "tx_6",
+      "reference": "RET-261226-F312",
+      "userId": "usr_demo_mariano",
+      "accountId": "acc_demo_mariano",
+      "type": "withdrawal",
+      "direction": "debit",
+      "amount": 450,
+      "currency": "EUR",
+      "status": "pending",
+      "description": "Demande de retrait simulée — Compte externe test",
+      "counterparty": "Compte externe démo",
+      "createdAt": "2026-12-27T17:00:28.663Z"
+    }
+  ],
+  "deposits": [
+    {
+      "id": "dep_1",
+      "reference": "DEP-261201-A91F",
+      "userId": "usr_demo_mariano",
+      "accountId": "acc_demo_mariano",
+      "amount": 12000,
+      "currency": "EUR",
+      "method": "Virement bancaire simulé",
+      "externalReference": "REF-TEST-8801",
+      "status": "approved",
+      "adminComment": "Justificatif conforme à la démonstration.",
+      "reviewedAt": "2026-12-01T17:00:28.663Z",
+      "creditedTransactionId": "tx_1",
+      "createdAt": "2026-11-30T17:00:28.663Z",
+      "updatedAt": "2026-12-01T17:00:28.663Z"
+    },
+    {
+      "id": "dep_2",
+      "reference": "DEP-261227-B81C",
+      "userId": "usr_demo_mariano",
+      "accountId": "acc_demo_mariano",
+      "amount": 1500,
+      "currency": "EUR",
+      "method": "Mobile Money simulé",
+      "externalReference": "MM-DEMO-4429",
+      "proofFilename": "recu-demo-mobile.pdf",
+      "proofMime": "application/pdf",
+      "status": "pending",
+      "createdAt": "2026-12-28T17:00:28.663Z",
+      "updatedAt": "2026-12-28T17:00:28.663Z"
+    }
+  ],
+  "withdrawals": [
+    {
+      "id": "wdr_1",
+      "reference": "RET-261226-F312",
+      "userId": "usr_demo_mariano",
+      "accountId": "acc_demo_mariano",
+      "amount": 450,
+      "currency": "EUR",
+      "destinationLabel": "Compte externe fictif •• 0914",
+      "description": "Test de retrait standard",
+      "status": "pending",
+      "createdAt": "2026-12-27T17:00:28.663Z",
+      "updatedAt": "2026-12-27T17:00:28.663Z"
+    }
+  ],
+  "virtualCards": [
+    {
+      "id": "card_demo_premium",
+      "userId": "usr_demo_mariano",
+      "accountId": "acc_demo_mariano",
+      "holderName": "MARIANO LAURENT",
+      "tier": "premium",
+      "maskedNumber": "4599 •••• •••• 7428",
+      "demoFullNumber": "4599 0012 8840 7428",
+      "demoExpiry": "09/29",
+      "demoCvv": "418",
+      "currency": "EUR",
+      "balance": 2450,
+      "status": "active",
+      "createdAt": "2026-11-24T17:00:28.663Z"
+    },
+    {
+      "id": "card_demo_classic",
+      "userId": "usr_demo_mariano",
+      "accountId": "acc_demo_mariano",
+      "holderName": "MARIANO LAURENT",
+      "tier": "classic",
+      "maskedNumber": "4532 •••• •••• 3104",
+      "demoFullNumber": "4532 0091 2274 3104",
+      "demoExpiry": "04/30",
+      "demoCvv": "802",
+      "currency": "EUR",
+      "balance": 620,
+      "status": "active",
+      "createdAt": "2026-12-09T17:00:28.663Z"
+    },
+    {
+      "id": "card_demo_virtual",
+      "userId": "usr_demo_mariano",
+      "accountId": "acc_demo_mariano",
+      "holderName": "MARIANO LAURENT",
+      "tier": "virtual",
+      "maskedNumber": "4916 •••• •••• 9951",
+      "demoFullNumber": "4916 0045 6618 9951",
+      "demoExpiry": "12/28",
+      "demoCvv": "275",
+      "currency": "EUR",
+      "balance": 180,
+      "status": "inactive",
+      "createdAt": "2026-12-22T17:00:28.663Z"
+    }
+  ],
+  "cardTransactions": [
+    {
+      "id": "ctx_1",
+      "cardId": "card_demo_premium",
+      "userId": "usr_demo_mariano",
+      "type": "topup",
+      "amount": 1500,
+      "currency": "EUR",
+      "description": "Recharge depuis compte principal démo",
+      "createdAt": "2026-12-17T17:00:28.663Z"
+    },
+    {
+      "id": "ctx_2",
+      "cardId": "card_demo_premium",
+      "userId": "usr_demo_mariano",
+      "type": "demo_purchase",
+      "amount": 149.9,
+      "currency": "EUR",
+      "description": "Abonnement SaaS (simulation)",
+      "createdAt": "2026-12-23T17:00:28.663Z"
+    },
+    {
+      "id": "ctx_3",
+      "cardId": "card_demo_classic",
+      "userId": "usr_demo_mariano",
+      "type": "topup",
+      "amount": 620,
+      "currency": "EUR",
+      "description": "Allocation mensuelle démo",
+      "createdAt": "2026-12-14T17:00:28.663Z"
+    }
+  ],
+  "loanApplications": [
+    {
+      "id": "loan_1",
+      "reference": "FIN-261215-5A01",
+      "userId": "usr_demo_mariano",
+      "fullName": "Mariano Laurent",
+      "email": "mariano.demo@nexusbank.local",
+      "phone": "+33 6 12 34 56 78",
+      "monthlyIncome": 4200,
+      "requestedAmount": 15000,
+      "durationMonths": 36,
+      "indicativeRate": 4.9,
+      "indicativeMonthlyPayment": 448.87,
+      "indicativeTotal": 16159.32,
+      "reason": "Équipement professionnel",
+      "projectDescription": "Simulation de financement pour équipement informatique et aménagement de bureau.",
+      "status": "in_review",
+      "adminComment": "Dossier en cours d’étude dans l’environnement de démonstration.",
+      "createdAt": "2026-12-16T17:00:28.663Z",
+      "updatedAt": "2026-12-24T17:00:28.663Z"
+    }
+  ],
+  "referrals": [
+    {
+      "id": "ref_1",
+      "referrerUserId": "usr_demo_mariano",
+      "referredUserId": "usr_ref_claire",
+      "referredDisplayName": "Claire D.",
+      "referralCodeUsed": "NEXUS-MARIANO-2026",
+      "status": "validated",
+      "bonusAmount": 25,
+      "currency": "EUR",
+      "createdAt": "2026-12-08T17:00:28.663Z"
+    },
+    {
+      "id": "ref_2",
+      "referrerUserId": "usr_demo_mariano",
+      "referredUserId": "usr_ref_karim",
+      "referredDisplayName": "Karim B.",
+      "referralCodeUsed": "NEXUS-MARIANO-2026",
+      "status": "validated",
+      "bonusAmount": 25,
+      "currency": "EUR",
+      "createdAt": "2026-12-17T17:00:28.663Z"
+    },
+    {
+      "id": "ref_3",
+      "referrerUserId": "usr_demo_mariano",
+      "referredUserId": "usr_ref_sophie",
+      "referredDisplayName": "Sophie M.",
+      "referralCodeUsed": "NEXUS-MARIANO-2026",
+      "status": "pending",
+      "bonusAmount": 25,
+      "currency": "EUR",
+      "createdAt": "2026-12-26T17:00:28.663Z"
+    }
+  ],
+  "referralRewards": [
+    {
+      "id": "rew_1",
+      "referralId": "ref_1",
+      "referrerUserId": "usr_demo_mariano",
+      "referredDisplayName": "Claire D.",
+      "amount": 25,
+      "currency": "EUR",
+      "status": "transferred",
+      "triggerEvent": "Inscription confirmée",
+      "transferredTransactionId": "tx_5",
+      "createdAt": "2026-12-09T17:00:28.663Z",
+      "updatedAt": "2026-12-25T17:00:28.663Z"
+    },
+    {
+      "id": "rew_2",
+      "referralId": "ref_2",
+      "referrerUserId": "usr_demo_mariano",
+      "referredDisplayName": "Karim B.",
+      "amount": 25,
+      "currency": "EUR",
+      "status": "validated",
+      "triggerEvent": "Inscription confirmée",
+      "createdAt": "2026-12-18T17:00:28.663Z",
+      "updatedAt": "2026-12-27T17:00:28.663Z"
+    },
+    {
+      "id": "rew_3",
+      "referralId": "ref_3",
+      "referrerUserId": "usr_demo_mariano",
+      "referredDisplayName": "Sophie M.",
+      "amount": 25,
+      "currency": "EUR",
+      "status": "pending",
+      "triggerEvent": "Inscription confirmée",
+      "createdAt": "2026-12-26T17:00:28.663Z",
+      "updatedAt": "2026-12-26T17:00:28.663Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "not_1",
+      "userId": "usr_demo_mariano",
+      "category": "affiliation",
+      "title": "Bonus d’affiliation disponible",
+      "body": "Votre parrainage de Karim B. a été validé : 25,00 € de démonstration sont prêts à être transférés.",
+      "isRead": false,
+      "createdAt": "2026-12-27T17:00:28.663Z"
+    },
+    {
+      "id": "not_2",
+      "userId": "usr_demo_mariano",
+      "category": "depot",
+      "title": "Demande de dépôt enregistrée",
+      "body": "Votre demande DEP-261227-B81C de 1 500,00 € est en attente de validation administrative.",
+      "isRead": false,
+      "createdAt": "2026-12-28T17:00:28.663Z"
+    },
+    {
+      "id": "not_3",
+      "userId": "usr_demo_mariano",
+      "category": "financement",
+      "title": "Dossier de financement en étude",
+      "body": "Votre simulation FIN-261215-5A01 est passée au statut « En étude ».",
+      "isRead": true,
+      "createdAt": "2026-12-24T17:00:28.663Z"
+    }
+  ],
+  "supportMessages": [
+    {
+      "id": "sup_1",
+      "reference": "SUP-261222-81A2",
+      "userId": "usr_demo_mariano",
+      "userEmail": "mariano.demo@nexusbank.local",
+      "category": "Cartes virtuelles",
+      "subject": "Augmenter le plafond de démonstration",
+      "message": "Bonjour, est-il possible de tester un rechargement supérieur sur ma carte NEXUS Premium ?",
+      "status": "resolved",
+      "adminReply": "Bonjour Mariano, vous pouvez recharger votre carte virtuelle démo à tout moment depuis le module Cartes bancaires.",
+      "createdAt": "2026-12-23T17:00:28.663Z",
+      "updatedAt": "2026-12-25T17:00:28.663Z"
+    }
+  ],
+  "contactMessages": [],
+  "adminUsers": [],
+  "auditLogs": [
+    {
+      "id": "aud_1",
+      "actorEmail": "système",
+      "action": "SEED_DEMO_DATA",
+      "entityType": "system",
+      "details": {
+        "note": "Initialisation de l’environnement de démonstration NEXUS BANK"
+      },
+      "createdAt": "2026-11-17T17:00:28.663Z"
+    }
+  ],
+  "otps": [],
+  "sessions": [],
+  "idempotencyKeys": {},
+  "affiliateSettings": {
+    "bonusAmount": 25,
+    "currency": "EUR",
+    "triggerEvent": "Inscription confirmée",
+    "conditions": "Le filleul doit vérifier son adresse e-mail et valider son inscription dans l’environnement de démonstration.",
+    "enabled": true
+  },
+  "adminBootstrapped": false
+}

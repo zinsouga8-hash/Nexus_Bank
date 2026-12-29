@@ -1,0 +1,6 @@
+{
+  "name": "NEXUS BANK",
+  "description": "Application web Full-Stack de néobanque digitale de démonstration : espace client, cartes virtuelles, virements internes, programme d'affiliation et console administrateur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
