@@ -148,7 +148,7 @@ export function PublicLayout({ children }: { children: ReactNode }) {
               <li><Link to="/connexion" className="hover:text-white transition-colors">Espace client</Link></li>
               <li><Link to="/inscription" className="hover:text-white transition-colors">Ouvrir un compte</Link></li>
               <li><Link to="/admin" className="hover:text-white transition-colors">Administration</Link></li>
-              <li><span className="text-slate-500">Support : support@nexusbank-demo.local</span></li>
+              <li><span className="text-slate-500">Support : support@nexusbank.site</span></li>
             </ul>
           </div>
         </div>

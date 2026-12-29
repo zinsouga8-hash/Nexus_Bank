@@ -171,7 +171,7 @@ export function createApiRouter(store: NexusStore = defaultStore): Router {
   router.get('/public/config', (_req: Request, res: Response) => {
     const db = store.snapshot();
     res.json({
-      supportEmail: process.env.SUPPORT_EMAIL || 'support@nexusbank-demo.local',
+      supportEmail: process.env.SUPPORT_EMAIL || 'support@nexusbank.site',
       supportWhatsApp: process.env.SUPPORT_WHATSAPP || '+33 6 00 00 00 00',
       affiliateBonusAmount: db.affiliateSettings.bonusAmount,
       affiliateCurrency: db.affiliateSettings.currency,

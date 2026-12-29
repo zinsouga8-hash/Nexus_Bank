@@ -51,7 +51,7 @@ function renderBrandLayout(title: string, intro: string, contentHtml: string): s
             </tr>
             <tr>
               <td style="background:#F3F5F8;padding:18px 32px;font-size:12px;color:#64748B;">
-                © ${new Date().getFullYear()} NEXUS BANK · Support : ${escapeHtml(process.env.SUPPORT_EMAIL || 'support@nexusbank-demo.local')}
+                © ${new Date().getFullYear()} NEXUS BANK · Support : ${escapeHtml(process.env.SUPPORT_EMAIL || 'support@nexusbank.site')}
               </td>
             </tr>
           </table>

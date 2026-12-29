@@ -231,7 +231,7 @@ export function ContactPage() {
           <div className="space-y-3 pt-2 text-sm">
             <div className="flex items-center gap-3">
               <Mail className="w-4 h-4 text-[#FF6B00]" />
-              <span>support@nexusbank-demo.local</span>
+              <span>support@nexusbank.site</span>
             </div>
             <div className="flex items-center gap-3">
               <MessageCircle className="w-4 h-4 text-[#FF6B00]" />

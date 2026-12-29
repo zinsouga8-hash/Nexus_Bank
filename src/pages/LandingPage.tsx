@@ -422,7 +422,7 @@ export function LandingPage() {
             <div className="space-y-4 text-sm">
               <div className="flex items-center gap-3 text-[#071A33] dark:text-white">
                 <Mail className="w-4 h-4 text-[#FF6B00]" />
-                <span>support@nexusbank-demo.local</span>
+                <span>support@nexusbank.site</span>
               </div>
               <div className="flex items-center gap-3 text-[#071A33] dark:text-white">
                 <MessageCircle className="w-4 h-4 text-[#FF6B00]" />
